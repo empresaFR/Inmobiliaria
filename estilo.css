@@ -1,0 +1,352 @@
+body{
+    font-family: Arial;
+    background:#f5f7fb;
+    padding:20px;
+}
+
+h1{
+    color:#0f172a;
+}
+
+a{
+    display:inline-block;
+    margin:10px;
+    padding:10px;
+    background:#2563eb;
+    color:white;
+    text-decoration:none;
+    border-radius:8px;
+}
+
+a:hover{
+    background:#1d4ed8;
+}
+
+table{
+    background:white;
+    border-collapse:collapse;
+    width:100%;
+}
+
+td,th{
+    padding:10px;
+}
+.venta-form{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#0f172a,#1e3a8a);
+}
+
+.venta-card{
+    background:#fff;
+    padding:30px;
+    border-radius:16px;
+    width:320px;
+    box-shadow:0 20px 60px rgba(0,0,0,0.3);
+    text-align:center;
+    transition:.3s;
+}
+
+.venta-card:hover{
+    transform:translateY(-5px);
+}
+
+.venta-title{
+    margin-bottom:20px;
+    color:#0f172a;
+}
+
+.venta-input{
+    width:100%;
+    padding:12px;
+    margin:8px 0;
+    border:1px solid #384257;
+    border-radius:10px;
+    outline:none;
+    transition:.3s;
+}
+
+.venta-input:focus{
+    border-color:#2563eb;
+    box-shadow:0 0 10px rgba(37,99,235,0.2);
+}
+
+.venta-btn{
+    width:100%;
+    padding:12px;
+    margin-top:10px;
+    border:none;
+    border-radius:10px;
+    background:#2563eb;
+    color:white;
+    font-weight:bold;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.venta-btn:hover{
+    background:#1e40af;
+    transform:scale(1.03);
+}
+.ventas-container{
+    min-height:100vh;
+    width:100%;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:flex-start;
+    padding:40px 20px;
+}
+
+/* =========================
+   TITULO
+========================= */
+
+.ventas-title{
+    color:rgb(255, 255, 255);
+    margin-bottom:20px;
+    font-size:28px;
+}
+
+/* =========================
+   CARD PRINCIPAL
+========================= */
+
+.ventas-card{
+    width:100%;
+    max-width:900px;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter: blur(12px);
+    border-radius:16px;
+    overflow:hidden;
+    box-shadow:0 20px 60px rgba(0,0,0,0.4);
+    border:1px solid rgba(255,255,255,0.1);
+}
+
+/* =========================
+   TABLA
+========================= */
+
+.ventas-table{
+    width:100%;
+    border-collapse:collapse;
+    color:white;
+}
+
+.ventas-table thead{
+    background:rgba(37,99,235,0.9);
+}
+
+.ventas-table th,
+.ventas-table td{
+    padding:14px;
+    text-align:center;
+}
+
+.ventas-table tbody tr{
+    transition:0.3s;
+}
+
+.ventas-table tbody tr:hover{
+    background:rgba(255,255,255,0.08);
+}
+
+/* =========================
+   ESTADOS
+========================= */
+
+.estado{
+    padding:6px 10px;
+    border-radius:8px;
+    font-size:12px;
+    font-weight:bold;
+}
+
+.estado.vendida{
+    background:#22c55e;
+    color:white;
+}
+
+.estado.pendiente{
+    background:#facc15;
+    color:#111827;
+}
+
+.estado.cancelada{
+    background:#ef4444;
+    color:white;
+}
+/* =========================
+   RESET + FULL BACKGROUND
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+html, body {
+    height: 100%;
+}
+
+body {
+    background: linear-gradient(135deg, #0f172a, #1e3a8a);
+    color: white;
+}
+
+/* =========================
+   HOME CONTAINER
+========================= */
+
+.home-container{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    padding:40px;
+}
+
+/* =========================
+   TITULOS
+========================= */
+
+.home-title{
+    font-size:36px;
+    font-weight:800;
+    margin-bottom:10px;
+    color:white ;
+}
+
+.home-subtitle{
+    color:#cbd5e1;
+    margin-bottom:40px;
+}
+
+/* =========================
+   GRID
+========================= */
+
+.home-grid{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+/* =========================
+   CARDS
+========================= */
+
+.home-card{
+    width:250px;
+    padding:25px;
+    border-radius:16px;
+    text-decoration:none;
+    color:white;
+
+    background:rgba(255,255,255,0.08);
+    backdrop-filter: blur(12px);
+    border:1px solid rgba(255,255,255,0.1);
+
+    transition:0.3s;
+}
+
+.home-card h2{
+    margin-bottom:10px;
+    color:#38bdf8;
+}
+
+.home-card p{
+    font-size:14px;
+    color:#cbd5e1;
+}
+
+/* =========================
+   HOVER
+========================= */
+
+.home-card:hover{
+    transform:translateY(-8px) scale(1.02);
+    background:rgba(255,255,255,0.12);
+    box-shadow:0 20px 50px rgba(0,0,0,0.4);
+}
+/* =========================
+   LIQUIDACION CONTAINER
+========================= */
+
+.liq-container{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#0f172a,#1e3a8a);
+    padding:30px;
+}
+
+/* =========================
+   TITULO
+========================= */
+
+.liq-title{
+    color:white;
+    margin-bottom:20px;
+    font-size:30px;
+}
+
+/* =========================
+   CARD
+========================= */
+
+.liq-card{
+    background:rgba(255,255,255,0.08);
+    backdrop-filter: blur(12px);
+    border:1px solid rgba(255,255,255,0.1);
+    border-radius:18px;
+    padding:40px;
+    text-align:center;
+    width:100%;
+    max-width:400px;
+    box-shadow:0 20px 60px rgba(0,0,0,0.4);
+}
+
+/* =========================
+   TEXTO
+========================= */
+
+.liq-label{
+    color:#cbd5e1;
+    margin-bottom:10px;
+}
+
+.liq-total{
+    font-size:42px;
+    font-weight:800;
+    color:#38bdf8;
+    margin-bottom:20px;
+}
+
+/* =========================
+   BOTON
+========================= */
+
+.liq-btn{
+    display:inline-block;
+    padding:10px 16px;
+    border-radius:10px;
+    background:#2563eb;
+    color:white;
+    text-decoration:none;
+    transition:0.3s;
+}
+
+.liq-btn:hover{
+    background:#1d4ed8;
+    transform:translateY(-3px);
+}
